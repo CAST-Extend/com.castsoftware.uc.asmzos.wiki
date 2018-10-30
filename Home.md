@@ -87,8 +87,8 @@ Define Refine Target for Mainframe filter Analysis Unit Mainframe and Object Typ
  
 # 5	What the results expected
 Once the analysis has completed the following objects will be displayed in CAST Enlighten.
-o	Object Name : FS1I2007
-o	Object Type : ASMZOS Program
+* Object Name : FS1I2007
+* Object Type : ASMZOS Program
 
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG012.PNG?raw=true)
 
@@ -109,10 +109,10 @@ No additional information is available
 No additional information is available
 
 # 7	Components present in the package
-o	ASMZOSLanguagePattern.xml
-o	The XML file used of UA ASMZOS Extension to parse the Assembler Source Code to find the CALL to other programs 
-o	ASMZOSMetaModel.xml
-o	The XML metamodel associated to the UA ASMZOS Extension
+* ASMZOSLanguagePattern.xml
+* * The XML file used of UA ASMZOS Extension to parse the Assembler Source Code to find the CALL to other programs 
+* ASMZOSMetaModel.xml
+* * The XML metamodel associated to the UA ASMZOS Extension
 o	Launch.bat
 o	The  pre-process batch used to copy the Assembler files to analyse and to insert the tags to define the body of source to parse 
 o	TestCases folder
