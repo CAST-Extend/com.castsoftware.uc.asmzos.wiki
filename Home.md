@@ -36,10 +36,10 @@ The CAST Extension Downloader is provided along with the CAST Installation
 # 3.2.2	Install the Extension 
 Before to install the Extension, you have to create and customize it as showed into CAST Software Documentation "Cookbooks Working with CAST AIP Extensions".
 After customization the Extension installation is available directly from CAST Server Manager. 
-•	Open CAST Server Manger
-•	Create new or existing triplet schema 
-•	Select the Extension to install it on schema
-•	Click to proceed to install
+* Open CAST Server Manger
+* Create new or existing triplet schema 
+* Select the Extension to install it on schema
+* Click to proceed to install
  
  ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG005.PNG?raw=true)
 
