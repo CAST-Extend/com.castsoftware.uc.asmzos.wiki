@@ -8,7 +8,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
-•	Link Call from ASM Program to ASM Program or Cobol Program
+* Link Call from ASM Program to ASM Program or Cobol Program
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG002.PNG?raw=true)
  
 # 2	Compatibility
