@@ -4,7 +4,10 @@ The Extension should be used for Mainframe COBOL and Assembler language. The ext
 The Extension implements customer metrics using CAST Universal Analyzer.
 # 1.1	Version
  The table below indicates the current version of the Extension and history of versions.
-![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG001.PNG?raw=true)
+![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG001a.PNG?raw=true)
+
+# 1.1.1	Change log 
+* Version 1.1.0 – Added proper link information.
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
@@ -109,6 +112,8 @@ No additional information is available
 No additional information is available
 
 # 7	Components present in the package
+* ASMZOSInformationTracking.xml
+  * The XML file is used to define proper link created by UA ASMZOS Estension
 * ASMZOSLanguagePattern.xml
   * The XML file used of UA ASMZOS Extension to parse the Assembler Source Code to find the CALL to other programs 
 * ASMZOSMetaModel.xml
