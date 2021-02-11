@@ -23,7 +23,10 @@ The Extension is covering the following use cases:
 # 2.1	CAST AIP compatibility
 The following table gives the list of CAST AIP configurations where the Extension has been implemented:
  
-![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG003.PNG?raw=true)
+| CAST AIP Release| Has previously Worked            | In version of extension            |  
+| ----------------|:----------------|:----------------|
+| 8.3.29           | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)         |  Current  |
+
 
 # 2.2	Other technology compatibility
 The Extension has been implemented in standard CAST AIP installation and platform, without other products or components using Universal Analyzer Framework.
