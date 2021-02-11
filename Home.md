@@ -60,32 +60,11 @@ The Extension is extending technology coverage for CAST operations as below spec
 
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG006.PNG?raw=true)
 
-
-# 4.3	Pre-proces (launch.bat)
-The  pre-process is a batch (launch.bat) defined in prepro extension subfolder for example like  “C:\ProgramData\CAST\CAST\Extensions\com.castsoftware.uc.asmzos.1.0.0\Configuration\Languages\ASMZOS”. 
-
- ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG007.PNG?raw=true)
-
-
-The batch uses as input information the application Deploy folder, LISA folder and LOGS folder. It copy the ASM source code files in LISA folder inserting at the top of source code the tag “BEGIN_PROGRAM(program name)” and at the both the tag “END_PROGRAM”. 
-These two tags are used to define to UA the boby of source code parsed by UA ASMZOS Extension. 
-
-This is the program before the tags.
-
-![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG008.PNG?raw=true)
-
-
-This is the program after the tags.
-
-![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG009.PNG?raw=true)
-
-
-The batch creates a log file (with final suffix LOG_PREPROCES) in log root directory like this “AU_ASM_60598-20180926-18321_LOG_PREPROCES.TXT”.
-# 4.4	Refine pattern and reference pattern
+# 4.3	Refine pattern and reference pattern
 In Application Dependencies Tab must be defined a custom dependency between source (UA Assembler) and target (Cobol) with a reference pattern to create the link. To do this you have to 
 o	Define custom dependencies Source / Target
 o	Define Target Refine  & Define Reference Pattern 
-# 4.5	Define dependencies with Refine pattern
+# 4.4	Define dependencies with Refine pattern
 Create custom dependencies Source as Universal (UA Assembler) and Target as Mainframe. 
  ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG010.PNG?raw=true)
 
