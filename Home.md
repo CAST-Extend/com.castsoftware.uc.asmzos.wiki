@@ -59,7 +59,7 @@ After customization the Extension installation is available directly from CAST S
 
 # 4	How to use
 # 4.1	Features and Environment
-The extension has been implemented with a pre-proces step for Assembler Source code Programs and the custom dependencies using Refine Target to Cobol Program and Reference Pattern to crate the link ASM Programs to ASM or COB Programs. 
+The extension has been implemented with a pre-proces step for Assembler Source code Programs. JCL to Assembler and Cobol to assembler calls are supported.
 # 4.2	Extension of technologies cover for UA
 The Extension is extending technology coverage for CAST operations as below specified. 
 
