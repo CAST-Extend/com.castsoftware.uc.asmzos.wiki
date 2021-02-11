@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.1.2           | Feb 2021        |  com.castsoftware.uc.asmzos.1.1.2  |
 | 1.1.1           | Feb 2021        |  com.castsoftware.uc.asmzos.1.1.1  |
 | 1.1.0           | March 2019      |  com.castsoftware.uc.asmzos.1.1.0  |
 | 1.0.0           | Sep   2018      |  com.castsoftware.uc.asmzos.1.0.0  |
@@ -13,6 +14,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 # 1.1.1	Change log 
 * Version 1.1.0 – Added proper link information.
 * Version 1.1.1 – Replaced Preprocessor tool with start_application.py.
+* Version 1.1.2 – JCL to Assembler and Cobol to Assemblers calls are supported
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
@@ -62,17 +64,6 @@ The extension has been implemented with a pre-proces step for Assembler Source c
 The Extension is extending technology coverage for CAST operations as below specified. 
 
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG006.PNG?raw=true)
-
-# 4.3	Refine pattern and reference pattern
-In Application Dependencies Tab must be defined a custom dependency between source (UA Assembler) and target (Cobol) with a reference pattern to create the link. To do this you have to 
-o	Define custom dependencies Source / Target
-o	Define Target Refine  & Define Reference Pattern 
-# 4.4	Define dependencies with Refine pattern
-Create custom dependencies Source as Universal (UA Assembler) and Target as Mainframe. 
- ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG010.PNG?raw=true)
-
-Define Refine Target for Mainframe filter Analysis Unit Mainframe and Object Type Cobol Program and Nested Cobol Program 
- ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG011.PNG?raw=true)
 
  
 # 5	What the results expected
