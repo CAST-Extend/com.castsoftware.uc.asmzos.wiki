@@ -4,10 +4,15 @@ The Extension should be used for Mainframe COBOL and Assembler language. The ext
 The Extension implements customer metrics using CAST Universal Analyzer.
 # 1.1	Version
  The table below indicates the current version of the Extension and history of versions.
-![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG001a.PNG?raw=true)
+| Version         | Date            | Name            |  
+| ----------------|:----------------|:----------------|
+| 1.1.1           | Feb 2021        |  com.castsoftware.uc.asmzos.1.1.1  |
+| 1.1.0           | March 2019      |  com.castsoftware.uc.asmzos.1.1.0  |
+| 1.0.0           | Sep   2018      |  com.castsoftware.uc.asmzos.1.0.0  |
 
 # 1.1.1	Change log 
 * Version 1.1.0 – Added proper link information.
+* Version 1.1.1 – Replaced Preprocessor tool with start_application.py.
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
