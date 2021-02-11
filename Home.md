@@ -118,8 +118,6 @@ No additional information is available
   * The XML file used of UA ASMZOS Extension to parse the Assembler Source Code to find the CALL to other programs 
 * ASMZOSMetaModel.xml
   * The XML metamodel associated to the UA ASMZOS Extension
-* Launch.bat
-  * The  pre-process batch used to copy the Assembler files to analyse and to insert the tags to define the body of source to parse 
 * TestCases folder
   * A folder with test case files used to develop the UA ASMZOS Extension 
 
