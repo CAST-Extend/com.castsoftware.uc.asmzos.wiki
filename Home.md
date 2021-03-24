@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.1.5           | Mar 2021        |  com.castsoftware.uc.asmzos.1.1.5  |
 | 1.1.4           | Mar 2021        |  com.castsoftware.uc.asmzos.1.1.4  |
 | 1.1.3           | Mar 2021        |  com.castsoftware.uc.asmzos.1.1.3  |
 | 1.1.2           | Feb 2021        |  com.castsoftware.uc.asmzos.1.1.2  |
@@ -17,8 +18,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 * Version 1.1.0 – Added proper link information.
 * Version 1.1.1 – Replaced Preprocessor tool with start_application.py.
 * Version 1.1.2 – JCL to Assembler and Cobol to Assemblers calls are supported
-* Version 1.1.3 – Calls from Assembler to Cobol via CALL macro is supported
-* Version 1.1.4 – Calls from Assembler to Cobol via EXEC CICS LINK is supported
+* Version 1.1.3 – Calls from Assembler to Cobol via CALL, EXEC CICS LINK and XCTL is supported. Calls from assembler to ideal,pli procedure is supported
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
