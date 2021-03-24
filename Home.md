@@ -74,7 +74,7 @@ Once the analysis has completed the following objects will be displayed in CAST 
 * Object Type : ASMZOS Program
 
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG012.PNG?raw=true)
-
+![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/Capture.JPG)
  
 # 5.1	Analysis strategy
 The Cast AI Administrator needs to know the technologies and the languages involved to customize the metrics and the extensions. 
