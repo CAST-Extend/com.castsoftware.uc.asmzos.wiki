@@ -70,10 +70,6 @@ The Extension is extending technology coverage for CAST operations as below spec
  
 # 5	What the results expected
 Once the analysis has completed the following objects will be displayed in CAST Enlighten.
-* Object Name : FS1I2007
-* Object Type : ASMZOS Program
-
-![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG012.PNG?raw=true)
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/Capture.JPG)
  
 # 5.1	Analysis strategy
