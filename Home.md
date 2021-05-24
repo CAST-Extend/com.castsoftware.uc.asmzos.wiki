@@ -22,6 +22,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 * Version 1.1.3 – Calls from Assembler to Cobol via CALL, EXEC CICS LINK and XCTL is supported. Calls from assembler to ideal,pli procedure is supported
 * Version 1.1.4 – Updated pre processor script
 * Version 1.1.5 – Updated pre processor script
+* Version 1.1.6 – fixed bug
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
