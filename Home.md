@@ -29,10 +29,11 @@ The Extension is covering the following use cases:
 * Link Call from ASM Program to ASM Program or Cobol Program
 
 
-| Techno| FP Counting            | Quality            |  
-| -------------------------------|:-------------------|
-| zoS Assembler                  | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)         | 
- 
+| Techno       | Function Point| Quality| 
+| -----------------------|:----:|:------:|
+| zoS Assembler |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    
+
+
 # 2	Compatibility
 # 2.1	CAST AIP compatibility
 The following table gives the list of CAST AIP configurations where the Extension has been implemented:
