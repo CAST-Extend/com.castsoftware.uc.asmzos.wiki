@@ -31,7 +31,7 @@ The Extension is covering the following use cases:
 
 | Techno       | Function Point| Quality| 
 | -----------------------|:----:|:------:|
-| zoS Assembler |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    
+| zoS Assembler |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)   |    
 
 
 # 2	Compatibility
