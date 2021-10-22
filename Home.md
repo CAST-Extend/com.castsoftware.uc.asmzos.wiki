@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.1.8           | Oct 2021        |  com.castsoftware.uc.asmzos.1.1.8  |
 | 1.1.7           | Oct 2021        |  com.castsoftware.uc.asmzos.1.1.7  |
 | 1.1.6           | May 2021        |  com.castsoftware.uc.asmzos.1.1.6  |
 | 1.1.5           | Apr 2021        |  com.castsoftware.uc.asmzos.1.1.5  |
@@ -25,6 +26,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 * Version 1.1.5 – Updated pre processor script
 * Version 1.1.6 – fixed bug
 * Version 1.1.7 – included MLC file extension
+* Version 1.1.8 – Fixed issue with Bookmark
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
