@@ -30,6 +30,8 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 * Version 1.1.7 – included MLC file extension
 * Version 1.1.8 – Fixed issue with Bookmark
 * Version 1.1.9 – Fixed issue with Bookmark
+* Version 1.1.10 – Minor Changes
+
 # 1.2	Use cases
 The Extension is covering the following use cases: 
 * Link Call from ASM Program to ASM Program or Cobol Program
