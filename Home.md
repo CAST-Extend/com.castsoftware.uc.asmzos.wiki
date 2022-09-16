@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.1.11          | Sep 2022        |  com.castsoftware.uc.asmzos.1.1.11  |
 | 1.1.10          | Nov 2021        |  com.castsoftware.uc.asmzos.1.1.10  |
 | 1.1.9           | Oct 2021        |  com.castsoftware.uc.asmzos.1.1.9  |
 | 1.1.8           | Oct 2021        |  com.castsoftware.uc.asmzos.1.1.8  |
@@ -31,6 +32,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 * Version 1.1.8 – Fixed issue with Bookmark
 * Version 1.1.9 – Fixed issue with Bookmark
 * Version 1.1.10 – Minor Changes
+* Version 1.1.11 – Added support to Assembler Macro
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
