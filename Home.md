@@ -36,6 +36,8 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 * Version 1.1.10 – Minor Changes
 * Version 1.1.11 – Added support to Assembler Macro
 * Version 1.1.13 – Replaced .tmp files with .zip file
+*  Version 1.0.14 
+Added dependency of com.castsoftware.labs.cobol.swcopy.update
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
