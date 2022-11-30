@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.1.15          | Nov 2022        |  com.castsoftware.uc.asmzos.1.1.15  |
 | 1.1.14          | Nov 2022        |  com.castsoftware.uc.asmzos.1.1.14  |
 | 1.1.13          | Nov 2022        |  com.castsoftware.uc.asmzos.1.1.13  |
 | 1.1.12          | Oct 2022        |  com.castsoftware.uc.asmzos.1.1.12  |
@@ -39,6 +40,8 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 * Version 1.1.13 – Replaced .tmp files with .zip file
 *  Version 1.0.14 
 Added dependency of com.castsoftware.labs.cobol.swcopy.update
+*  Version 1.0.15 
+Created links between Assembler and DB Objects
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
@@ -94,11 +97,18 @@ The Extension is extending technology coverage for CAST operations as below spec
 
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG006.PNG?raw=true)
 
+add dependency between assembler AU to SQL AU.
+
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.asmzos/master/asm_to_sql_dependency.JPG)
  
 # 5	What the results expected
 Once the analysis has completed the following objects will be displayed in CAST Enlighten.
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/Capture.JPG)
  
+Link between assembler program and DB Objects.
+
+![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.asmzos/master/asm_to_sql.JPG)
+
 # 5.1	Analysis strategy
 The Cast AI Administrator needs to know the technologies and the languages involved to customize the metrics and the extensions. 
 # 5.2	Extension of Technology Coverage, with UA/UI
