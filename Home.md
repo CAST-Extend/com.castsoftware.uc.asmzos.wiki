@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.1.17          | Jan 2023        |  com.castsoftware.uc.asmzos.1.1.17  |
 | 1.1.16          | Jan 2023        |  com.castsoftware.uc.asmzos.1.1.16  |
 | 1.1.15          | Nov 2022        |  com.castsoftware.uc.asmzos.1.1.15  |
 | 1.1.14          | Nov 2022        |  com.castsoftware.uc.asmzos.1.1.14  |
@@ -45,6 +46,8 @@ Added dependency of com.castsoftware.labs.cobol.swcopy.update
 Created links between Assembler and DB Objects
 *  Version 1.0.16 
 Source code will now be auto discovered in the console and AU is created. 
+*  Version 1.0.17 
+Dependency to Generic File discoverer is updated.
 # 1.2	Use cases
 The Extension is covering the following use cases: 
 * Link Call from ASM Program to ASM Program or Cobol Program
