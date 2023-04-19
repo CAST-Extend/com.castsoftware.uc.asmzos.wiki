@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.1.19          | Apr 2023        |  com.castsoftware.uc.asmzos.1.1.19  |
 | 1.1.18          | Mar 2023        |  com.castsoftware.uc.asmzos.1.1.18  |
 | 1.1.17          | Jan 2023        |  com.castsoftware.uc.asmzos.1.1.17  |
 | 1.1.16          | Jan 2023        |  com.castsoftware.uc.asmzos.1.1.16  |
@@ -51,6 +52,8 @@ Source code will now be auto discovered in the console and AU is created.
 Dependency to Generic File discoverer is updated.
 *  Version 1.0.18
 Updated DMT Discoverer.
+*  Version 1.0.19
+create callLink between Cobol object and assembler object for case of EXEC CICS LOAD.
  
 Dependency to Generic File discoverer is updated.
 # 1.2	Use cases
