@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.1.23          | May 2023        |  com.castsoftware.uc.asmzos.1.1.23  |
 | 1.1.22          | May 2023        |  com.castsoftware.uc.asmzos.1.1.22  |
 | 1.1.21          | May 2023        |  com.castsoftware.uc.asmzos.1.1.21  |
 | 1.1.20          | May 2023        |  com.castsoftware.uc.asmzos.1.1.20  |
@@ -65,6 +66,10 @@ Updated Language from "ASMZOS" to "Assembler".
 *  Version 1.0.22
 Fixed metamodel issue    
 Dependency to Generic File discoverer is updated.
+
+*  Version 1.0.23
+Updated analyzer for change in language name
+
 # 1.2	Use cases
 The Extension is covering the following use cases: 
 * Link Call from ASM Program to ASM Program or Cobol Program
