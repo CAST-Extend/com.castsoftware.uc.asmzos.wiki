@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.1.27          | Mar 2025        |  com.castsoftware.uc.asmzos.1.1.27  |
 | 1.1.26          | Nov 2024        |  com.castsoftware.uc.asmzos.1.1.26  |
 | 1.1.25          | July 2023       |  com.castsoftware.uc.asmzos.1.1.25  |
 | 1.1.24          | July 2023       |  com.castsoftware.uc.asmzos.1.1.24  |
@@ -81,6 +82,9 @@ Updated preprocessor
 
 *  Version 1.0.26
 commented out logging statments
+
+*  Version 1.0.27
+Added linux compatability
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
