@@ -86,6 +86,10 @@ commented out logging statments
 *  Version 1.0.27
 Added linux compatability
 
+*  Version 1.0.27
+Added Assembler SQL Query and missing tables
+Correction of a performance issue
+
 # 1.2	Use cases
 The Extension is covering the following use cases: 
 * Link Call from ASM Program to ASM Program or Cobol Program
