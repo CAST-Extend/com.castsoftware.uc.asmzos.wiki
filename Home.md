@@ -88,8 +88,9 @@ commented out logging statments
 Added linux compatability
 
 *  Version 1.2.0-funcrel
-Added Assembler SQL Query and missing tables
-Correction of a performance issue
+   * Added Assembler SQL Query 
+   * Added missing database objects
+   * Correction of a performance issue
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
