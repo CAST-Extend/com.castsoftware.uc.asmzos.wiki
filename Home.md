@@ -51,40 +51,40 @@ The Extension implements customer metrics using CAST Universal Analyzer.
 * Version 1.1.10 – Minor Changes
 * Version 1.1.11 – Added support to Assembler Macro
 * Version 1.1.13 – Replaced .tmp files with .zip file
-*  Version 1.0.14 
+*  Version 1.1.14 
 Added dependency of com.castsoftware.labs.cobol.swcopy.update
-*  Version 1.0.15 
+*  Version 1.1.15 
 Created links between Assembler and DB Objects
-*  Version 1.0.16 
+*  Version 1.1.16 
 Source code will now be auto discovered in the console and AU is created. 
-*  Version 1.0.17 
+*  Version 1.1.17 
 Dependency to Generic File discoverer is updated.
-*  Version 1.0.18
+*  Version 1.1.18
 Updated DMT Discoverer.
-*  Version 1.0.19
+*  Version 1.1.19
 create callLink between Cobol object and assembler object for case of EXEC CICS LOAD.
-*  Version 1.0.20
+*  Version 1.1.20
 Updated discoverer extension version in nuspec.
-*  Version 1.0.21
+*  Version 1.1.21
 Updated Language from "ASMZOS" to "Assembler".
 
-*  Version 1.0.22
+*  Version 1.1.22
 Fixed metamodel issue    
 Dependency to Generic File discoverer is updated.
 
-*  Version 1.0.23
+*  Version 1.1.23
 Updated analyzer for change in language name
 
-*  Version 1.0.24
+*  Version 1.1.24
 upgraded api version
 
-*  Version 1.0.25
+*  Version 1.1.25
 Updated preprocessor
 
-*  Version 1.0.26
+*  Version 1.1.26
 commented out logging statments
 
-*  Version 1.0.27
+*  Version 1.1.27
 Added linux compatability
 
 *  Version 1.2.0-funcrel
@@ -147,7 +147,7 @@ The Extension is extending technology coverage for CAST operations as below spec
 
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG006.PNG?raw=true)
 
-add dependency between assembler AU to SQL AU.
+add dependency between assembler AU to SQL AU (Only for versions 1.1.x).
 
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.asmzos/master/asm_to_sql_dependency.JPG)
  
