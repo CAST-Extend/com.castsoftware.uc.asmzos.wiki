@@ -109,6 +109,7 @@ The following table gives the list of CAST AIP configurations where the Extensio
 | CAST AIP Release| Has previously Worked            | In version of extension            |  
 | ----------------|:----------------|:----------------|
 | 8.3.29           | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)         |  Current  |
+| 8.4.x            | ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)         |  Current  |
 
 
 # 2.2	Other technology compatibility
