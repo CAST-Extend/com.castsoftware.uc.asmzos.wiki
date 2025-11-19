@@ -135,19 +135,13 @@ The CAST Extension Downloader is provided along with the CAST Installation
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG004.PNG?raw=true)
  
 # 3.2.2	Install the Extension 
-Before to install the Extension, you have to create and customize it as showed into CAST Software Documentation "Cookbooks Working with CAST AIP Extensions".
-After customization the Extension installation is available directly from CAST Server Manager. 
-* Open CAST Server Manger
-* Create new or existing triplet schema 
-* Select the Extension to install it on schema
-* Click to proceed to install
- 
- ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG005.PNG?raw=true)
 
+This extension will be installed automatically when Console's Fast Scan detects the present of file extensions listed above.  
 
 # 4	How to use
 # 4.1	Features and Environment
-The extension has been implemented with a pre-proces step for Assembler Source code Programs. JCL to Assembler and Cobol to assembler calls are supported.
+The extension has been implemented with a pre-process step for Assembler source code . JCL to Assembler and Cobol to assembler calls are supported.
+
 # 4.2	Extension of technologies cover for UA
 The Extension is extending technology coverage for CAST operations as below specified. 
 
@@ -157,20 +151,13 @@ Add dependency between assembler AU to SQL AU (Only for versions 1.1.x).
 
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.asmzos/master/asm_to_sql_dependency.JPG)
  
-# 5	What the results expected
+# 5	What are the results expected
 Once the analysis has completed the following objects will be displayed in CAST Enlighten.
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/Capture.JPG)
  
 Link between assembler program and DB Objects.
 
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.asmzos/master/asm_to_sql.JPG)
-
-# 5.1	Analysis strategy
-The Cast AI Administrator needs to know the technologies and the languages involved to customize the metrics and the extensions. 
-# 5.2	Extension of Technology Coverage, with UA/UI
-There is not specific requirement about packaging and delivering source code of specific technology with the custom Extension.
-# 5.3	Documentation history
-To be defined.
  
 
 # 6	Known limitations
@@ -180,13 +167,4 @@ No additional information is available
 # 6.2	Possible evolution
 No additional information is available
 
-# 7	Components present in the package
-* ASMZOSInformationTracking.xml
-  * The XML file is used to define proper link created by UA ASMZOS Estension
-* ASMZOSLanguagePattern.xml
-  * The XML file used of UA ASMZOS Extension to parse the Assembler Source Code to find the CALL to other programs 
-* ASMZOSMetaModel.xml
-  * The XML metamodel associated to the UA ASMZOS Extension
-* TestCases folder
-  * A folder with test case files used to develop the UA ASMZOS Extension 
-* Pre processor python script, analysis level and end_application scripts. 
+
