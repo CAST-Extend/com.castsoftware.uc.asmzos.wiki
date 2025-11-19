@@ -6,7 +6,8 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
-| 1.2.0-funcrel   | Nov 2025        |  com.castsoftware.uc.asmzos.1.2.0-funcrel  |
+| 1.2.1-funcrel   | Nov 2025        |  com.castsoftware.uc.asmzos.1.2.1-funcrel  |
+| 1.2.0-funcrel   | removed         |  com.castsoftware.uc.asmzos.1.2.0-funcrel  |
 | 1.1.27          | Mar 2025        |  com.castsoftware.uc.asmzos.1.1.27  |
 | 1.1.26          | Nov 2024        |  com.castsoftware.uc.asmzos.1.1.26  |
 | 1.1.25          | July 2023       |  com.castsoftware.uc.asmzos.1.1.25  |
@@ -92,6 +93,9 @@ Added linux compatability
    * Added missing database objects
    * Correction of a performance issue
 
+*  Version 1.2.1-funcrel
+   * Various enhancements (to be detailled) 
+
 # 1.2	Use cases
 The Extension is covering the following use cases: 
 * Link Call from ASM Program to ASM Program or Cobol Program
@@ -113,7 +117,9 @@ The following table gives the list of CAST AIP configurations where the Extensio
 
 
 # 2.2	Other technology compatibility
-The Extension has been implemented in standard CAST AIP installation and platform, without other products or components using Universal Analyzer Framework.
+The Extension has been implemented in standard CAST AIP installation and platform, using Universal Analyzer Framework.
+It is comptibles with Mainframe Analyzers as well as any analyzer compatible with the program linking protocol (See Universal Linker)  
+
 # 2.3	Recent implementation
 Not available
  
@@ -147,7 +153,7 @@ The Extension is extending technology coverage for CAST operations as below spec
 
 ![]( https://github.com/CAST-Extend/com.castsoftware.uc.asmzos/blob/master/IMG006.PNG?raw=true)
 
-add dependency between assembler AU to SQL AU (Only for versions 1.1.x).
+Add dependency between assembler AU to SQL AU (Only for versions 1.1.x).
 
 ![](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.asmzos/master/asm_to_sql_dependency.JPG)
  
@@ -164,7 +170,7 @@ The Cast AI Administrator needs to know the technologies and the languages invol
 # 5.2	Extension of Technology Coverage, with UA/UI
 There is not specific requirement about packaging and delivering source code of specific technology with the custom Extension.
 # 5.3	Documentation history
-To be define.
+To be defined.
  
 
 # 6	Known limitations
