@@ -98,7 +98,7 @@ Added linux compatability
    * Various enhancements (to be detailled) 
 
 *  Version 1.2.2-funcrel
-   * ASMZOSProgram inherits from CAST_Program
+   * Added inheritance of ASMZOSProgram from CAST_Program
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
