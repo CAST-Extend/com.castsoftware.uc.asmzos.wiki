@@ -6,6 +6,7 @@ The Extension implements customer metrics using CAST Universal Analyzer.
  The table below indicates the current version of the Extension and history of versions.
 | Version         | Date            | Name            |  
 | ----------------|:----------------|:----------------|
+| 1.2.2-funcrel   | Mar 2026        |  com.castsoftware.uc.asmzos.1.2.2-funcrel  |
 | 1.2.1-funcrel   | Nov 2025        |  com.castsoftware.uc.asmzos.1.2.1-funcrel  |
 | 1.2.0-funcrel   | removed         |  com.castsoftware.uc.asmzos.1.2.0-funcrel  |
 | 1.1.27          | Mar 2025        |  com.castsoftware.uc.asmzos.1.1.27  |
@@ -95,6 +96,9 @@ Added linux compatability
 
 *  Version 1.2.1-funcrel
    * Various enhancements (to be detailled) 
+
+*  Version 1.2.2-funcrel
+   * ASMZOSProgram inherits from CAST_Program
 
 # 1.2	Use cases
 The Extension is covering the following use cases: 
